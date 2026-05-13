@@ -1,0 +1,17 @@
+                n_asymptotic: 23
+                 n_curvature: 15
+                  n_topology: 5
+              n_catastrophic: 13
+                total_states: 60
+             gamma_form_corr: -0.1034
+             gamma_sorm_corr: 0.1491
+          topology_form_corr: -0.3530
+         cond_iteration_corr: -0.4233
+             aniso_sorm_corr: -0.0833
+    mean_fragmentation_ratio: 0.5265
+     min_fragmentation_ratio: 0.5043
+     max_fragmentation_ratio: 0.5552
+           mean_form_capture: 1.6383
+            min_form_capture: 0.6816
+            max_form_capture: 2.9659
+
